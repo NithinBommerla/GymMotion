@@ -1,0 +1,3 @@
+public enum ActivityType {
+    RUNNING, CHEST_PRESS, BICEPS, CARDIO, STRENGTH_TRAINING;
+}
